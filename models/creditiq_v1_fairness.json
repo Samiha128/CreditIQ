@@ -1,0 +1,312 @@
+{
+  "year": 2023,
+  "threshold": 0.922,
+  "note": "Measured on the 2023 test year at the auto-approval threshold. Gaps are in percentage points versus the reference group. Referral means review by a loan officer, never a denial.",
+  "attributes": {
+    "derived_race": {
+      "label": "Race",
+      "reference": "White",
+      "rows": [
+        {
+          "group": "2 or more minority races",
+          "n": 414,
+          "banks": 0.804,
+          "model": 0.842,
+          "auto": 0.543,
+          "banks_gap": -12.468,
+          "model_gap": -6.875,
+          "auto_gap": -19.439,
+          "auto_ratio": 0.737
+        },
+        {
+          "group": "American Indian or Alaska Native",
+          "n": 371,
+          "banks": 0.838,
+          "model": 0.856,
+          "auto": 0.59,
+          "banks_gap": -9.076,
+          "model_gap": -5.482,
+          "auto_gap": -14.758,
+          "auto_ratio": 0.8
+        },
+        {
+          "group": "Asian",
+          "n": 9893,
+          "banks": 0.901,
+          "model": 0.904,
+          "auto": 0.804,
+          "banks_gap": -2.84,
+          "model_gap": -0.658,
+          "auto_gap": 6.593,
+          "auto_ratio": 1.089
+        },
+        {
+          "group": "Black or African American",
+          "n": 28206,
+          "banks": 0.831,
+          "model": 0.85,
+          "auto": 0.491,
+          "banks_gap": -9.768,
+          "model_gap": -6.115,
+          "auto_gap": -24.734,
+          "auto_ratio": 0.665
+        },
+        {
+          "group": "Joint",
+          "n": 2377,
+          "banks": 0.92,
+          "model": 0.916,
+          "auto": 0.777,
+          "banks_gap": -0.854,
+          "model_gap": 0.548,
+          "auto_gap": 3.958,
+          "auto_ratio": 1.054
+        },
+        {
+          "group": "Race Not Available",
+          "n": 19879,
+          "banks": 0.868,
+          "model": 0.886,
+          "auto": 0.665,
+          "banks_gap": -6.068,
+          "model_gap": -2.517,
+          "auto_gap": -7.26,
+          "auto_ratio": 0.902
+        },
+        {
+          "group": "White",
+          "n": 58830,
+          "banks": 0.929,
+          "model": 0.911,
+          "auto": 0.738,
+          "banks_gap": 0,
+          "model_gap": 0,
+          "auto_gap": 0,
+          "auto_ratio": 1.0
+        }
+      ]
+    },
+    "derived_sex": {
+      "label": "Sex",
+      "reference": "Male",
+      "rows": [
+        {
+          "group": "Female",
+          "n": 32404,
+          "banks": 0.873,
+          "model": 0.869,
+          "auto": 0.577,
+          "banks_gap": -1.591,
+          "model_gap": -1.984,
+          "auto_gap": -8.697,
+          "auto_ratio": 0.869
+        },
+        {
+          "group": "Joint",
+          "n": 36765,
+          "banks": 0.92,
+          "model": 0.914,
+          "auto": 0.767,
+          "banks_gap": 3.137,
+          "model_gap": 2.538,
+          "auto_gap": 10.339,
+          "auto_ratio": 1.156
+        },
+        {
+          "group": "Male",
+          "n": 42797,
+          "banks": 0.889,
+          "model": 0.889,
+          "auto": 0.664,
+          "banks_gap": 0,
+          "model_gap": 0,
+          "auto_gap": 0,
+          "auto_ratio": 1.0
+        },
+        {
+          "group": "Sex Not Available",
+          "n": 8204,
+          "banks": 0.869,
+          "model": 0.888,
+          "auto": 0.679,
+          "banks_gap": -2.008,
+          "model_gap": -0.041,
+          "auto_gap": 1.507,
+          "auto_ratio": 1.023
+        }
+      ]
+    },
+    "derived_ethnicity": {
+      "label": "Ethnicity",
+      "reference": "Not Hispanic or Latino",
+      "rows": [
+        {
+          "group": "Ethnicity Not Available",
+          "n": 18949,
+          "banks": 0.87,
+          "model": 0.886,
+          "auto": 0.674,
+          "banks_gap": -2.893,
+          "model_gap": -0.775,
+          "auto_gap": -0.375,
+          "auto_ratio": 0.994
+        },
+        {
+          "group": "Hispanic or Latino",
+          "n": 11099,
+          "banks": 0.88,
+          "model": 0.878,
+          "auto": 0.62,
+          "banks_gap": -1.85,
+          "model_gap": -1.621,
+          "auto_gap": -5.765,
+          "auto_ratio": 0.915
+        },
+        {
+          "group": "Joint",
+          "n": 2548,
+          "banks": 0.909,
+          "model": 0.906,
+          "auto": 0.74,
+          "banks_gap": 0.971,
+          "model_gap": 1.236,
+          "auto_gap": 6.245,
+          "auto_ratio": 1.092
+        },
+        {
+          "group": "Not Hispanic or Latino",
+          "n": 87462,
+          "banks": 0.899,
+          "model": 0.894,
+          "auto": 0.677,
+          "banks_gap": 0,
+          "model_gap": 0,
+          "auto_gap": 0,
+          "auto_ratio": 1.0
+        }
+      ]
+    },
+    "applicant_age": {
+      "label": "Age",
+      "reference": "35-44",
+      "rows": [
+        {
+          "group": "<25",
+          "n": 6665,
+          "banks": 0.898,
+          "model": 0.882,
+          "auto": 0.576,
+          "banks_gap": 1.318,
+          "model_gap": -0.605,
+          "auto_gap": -9.139,
+          "auto_ratio": 0.863
+        },
+        {
+          "group": "25-34",
+          "n": 36763,
+          "banks": 0.909,
+          "model": 0.898,
+          "auto": 0.679,
+          "banks_gap": 2.405,
+          "model_gap": 0.992,
+          "auto_gap": 1.241,
+          "auto_ratio": 1.019
+        },
+        {
+          "group": "35-44",
+          "n": 32323,
+          "banks": 0.885,
+          "model": 0.888,
+          "auto": 0.667,
+          "banks_gap": 0,
+          "model_gap": 0,
+          "auto_gap": 0,
+          "auto_ratio": 1.0
+        },
+        {
+          "group": "45-54",
+          "n": 21928,
+          "banks": 0.874,
+          "model": 0.885,
+          "auto": 0.659,
+          "banks_gap": -1.083,
+          "model_gap": -0.294,
+          "auto_gap": -0.769,
+          "auto_ratio": 0.988
+        },
+        {
+          "group": "55-64",
+          "n": 14161,
+          "banks": 0.886,
+          "model": 0.892,
+          "auto": 0.694,
+          "banks_gap": 0.065,
+          "model_gap": 0.398,
+          "auto_gap": 2.645,
+          "auto_ratio": 1.04
+        },
+        {
+          "group": "65-74",
+          "n": 6425,
+          "banks": 0.904,
+          "model": 0.898,
+          "auto": 0.736,
+          "banks_gap": 1.918,
+          "model_gap": 0.994,
+          "auto_gap": 6.911,
+          "auto_ratio": 1.104
+        },
+        {
+          "group": ">74",
+          "n": 1875,
+          "banks": 0.92,
+          "model": 0.909,
+          "auto": 0.773,
+          "banks_gap": 3.49,
+          "model_gap": 2.101,
+          "auto_gap": 10.625,
+          "auto_ratio": 1.159
+        }
+      ]
+    }
+  },
+  "confidence_intervals": {
+    "Black or African American": [
+      -24.7,
+      -25.4,
+      -24.0
+    ],
+    "Asian": [
+      6.6,
+      5.7,
+      7.5
+    ],
+    "Female": [
+      -8.7,
+      -9.4,
+      -7.9
+    ],
+    "Hispanic or Latino": [
+      -5.8,
+      -6.7,
+      -4.8
+    ],
+    "<25": [
+      -9.1,
+      -10.4,
+      -7.9
+    ]
+  },
+  "gate": {
+    "metric": "Largest gap in average approval probability versus the reference group",
+    "limit": 0.1,
+    "value": 0.069,
+    "passed": true
+  },
+  "limitations": [
+    "The model learns what lenders decided, not whether borrowers repaid. It inherits any bias in those decisions.",
+    "HMDA has no credit scores, and credit history is a common reason for denial, which caps accuracy.",
+    "Protected attributes are never model inputs, but correlated features can still carry their effect.",
+    "Debt-to-income is estimated with an assumed 6.8% rate, 1.5% tax and insurance. A lender uses real figures."
+  ]
+}

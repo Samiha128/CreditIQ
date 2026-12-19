@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: creditiq-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL        # paste the Neon connection string in the Render dashboard
+        sync: false
+      - key: ALLOWED_ORIGINS     # your Vercel URL, e.g. https://creditiq.vercel.app
+        sync: false

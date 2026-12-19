@@ -1,0 +1,10 @@
+fastapi==0.168.3
+uvicorn==0.58.0
+xgboost
+scikit-learn
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+httpx
+pytest

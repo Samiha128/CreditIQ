@@ -1,0 +1,26 @@
+{
+  "model_version": "hmda-ga2022-v1",
+  "trained_on": "HMDA Georgia 2022 (home purchase)",
+  "tested_on": "HMDA Georgia 2023",
+  "features": [
+    "loan_amount",
+    "income",
+    "dti",
+    "ltv",
+    "property_value",
+    "loan_term",
+    "log_income",
+    "loan_to_income",
+    "has_coapplicant",
+    "loan_type",
+    "conforming_loan_limit"
+  ],
+  "threshold": 0.922,
+  "test": {
+    "roc_auc": 0.7892,
+    "pr_auc_denial": 0.5351,
+    "automation": 0.6727,
+    "wrong_auto_approval": 0.0478
+  },
+  "policy": "model never denies: auto-approve above threshold, otherwise refer to a loan officer"
+}

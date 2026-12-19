@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+matplotlib
+jupyter
+fastapi==0.168.3
+uvicorn==0.58.0
