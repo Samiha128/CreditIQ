@@ -1,3 +1,13 @@
+---
+title: CreditIQ API
+emoji: 🏦
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # CreditIQ
 
 Explainable, fairness-aware mortgage pre-screening. A model trained on public HMDA data (Georgia, home purchases)
